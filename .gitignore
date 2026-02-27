@@ -1,0 +1,11 @@
+# Secrets
+api_keys.txt
+.env
+*.env
+
+# Colab system files
+.config/
+sample_data/
+
+# Logs
+*.log
